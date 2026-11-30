@@ -36,7 +36,11 @@
 - [꿈 일기](https://freud-dream-diary.vercel.app/diary.html): 꿈 기록, 달력, 패턴 통계, 꿈 해몽 기록지 PDF
 - [이론 노트](https://freud-dream-diary.vercel.app/theory/index.html): 압축·전치·소원성취·낮의 잔재 등 프로이트 꿈 이론 정리
 - [전체 목록](https://freud-dream-diary.vercel.app/symbols.html): 카테고리별 꿈해몽 목록
+- [맞춤 해석기](https://freud-dream-diary.vercel.app/interpreter.html): 꿈의 장면, 감정, 최근 상황을 고르면 질문형 해석 제공
+- [해몽 읽는 법](https://freud-dream-diary.vercel.app/guide.html): 해몽을 안전하게 읽는 다섯 단계
 
 ## 사이트 정보
 - [소개](https://freud-dream-diary.vercel.app/about.html)
+- [편집 방침](https://freud-dream-diary.vercel.app/editorial.html)
+- [참고 출처](https://freud-dream-diary.vercel.app/sources.html)
 - [문의](https://freud-dream-diary.vercel.app/contact.html)
