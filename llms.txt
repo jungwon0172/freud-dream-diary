@@ -1,6 +1,6 @@
 # 프로이트 꿈해몽
 
-> 뱀꿈·돈꿈·이빨 빠지는 꿈 등 자주 검색되는 꿈을 전통 해몽과 정신분석(프로이트) 관점으로 함께 풀이하는 한국어 꿈해몽 사전. 꿈 일기·달력·기록지 PDF 도구와 프로이트 꿈 이론 노트를 제공한다. 풀이는 교육·오락 목적이며 운세나 의학적 진단이 아니다.
+> 자주 검색되는 꿈 63개를 전통 해몽, 정신분석(프로이트와 융), 꿈 연구로 나누어 풀이하는 한국어 꿈해몽 사전. 꿈 일기, 맞춤 해석, 조합 해석, 자유연상 도구를 제공한다. 풀이는 교육·오락 목적이며 예언이나 의학적 진단이 아니다.
 
 ## 꿈해몽 풀이
 - [뱀 꿈 해몽](https://freud-dream-diary.vercel.app/dream/snake.html): 뱀 꿈은 전통 해몽에서 재물운과 태몽의 대표적인 상징으로 꼽힙니다.
@@ -31,16 +31,91 @@
 - [길을 잃는 꿈 해몽](https://freud-dream-diary.vercel.app/dream/lost.html): 길을 잃는 꿈은 현재 방향성에 대한 혼란이나 불안을 반영하는 경우가 많습니다.
 - [거미 꿈 해몽](https://freud-dream-diary.vercel.app/dream/spider.html): 거미 꿈은 징그러운 이미지와 달리 전통 해몽에서 재물운으로 해석되기도 합니다.
 - [신발 잃어버리는 꿈 해몽](https://freud-dream-diary.vercel.app/dream/shoes.html): 신발 꿈은 자신의 입지나 사회적 역할에 대한 불안을 반영하는 경우가 많습니다.
+- [호랑이 꿈 해몽](https://freud-dream-diary.vercel.app/dream/tiger.html): 호랑이 꿈은 권위 있는 사람, 명예, 태몽을 뜻하는 힘센 길몽으로 전해집니다.
+- [강아지·개 꿈 해몽](https://freud-dream-diary.vercel.app/dream/dog.html): 개 꿈은 가까운 사람과의 믿음을 뜻하며, 반기는지 짖는지에 따라 풀이가 달라집니다.
+- [고양이 꿈 해몽](https://freud-dream-diary.vercel.app/dream/cat.html): 고양이 꿈은 속을 알기 어려운 사람이나 나의 독립심을 뜻하는 꿈으로 풀이합니다.
+- [소 꿈 해몽](https://freud-dream-diary.vercel.app/dream/cow.html): 소 꿈은 조상과 살림 밑천을 뜻해, 집에 들어오면 재산이 느는 꿈으로 봅니다.
+- [새 꿈 해몽](https://freud-dream-diary.vercel.app/dream/bird.html): 새 꿈은 소식과 자유를 뜻하며, 어떤 새인지와 날고 있는지에 따라 풀이가 갈립니다.
+- [쥐 꿈 해몽](https://freud-dream-diary.vercel.app/dream/rat.html): 쥐 꿈은 새어 나가는 재물이나 작은 걱정을 뜻하며, 잡으면 해결로 봅니다.
+- [벌레 꿈 해몽](https://freud-dream-diary.vercel.app/dream/bug.html): 벌레 꿈은 성가신 근심을 뜻하며, 몸에서 나오면 근심이 빠져나간다고 풀이합니다.
+- [지진 꿈 해몽](https://freud-dream-diary.vercel.app/dream/earthquake.html): 지진 꿈은 삶의 바탕이 흔들리는 큰 변화를 뜻하는 꿈으로 풀이합니다.
+- [비 꿈 해몽](https://freud-dream-diary.vercel.app/dream/rain.html): 비 꿈은 은혜와 소원 성취로 보며, 심리적으로는 감정이 쏟아지는 장면입니다.
+- [눈 꿈 해몽](https://freud-dream-diary.vercel.app/dream/snow.html): 눈 꿈은 깨끗한 새 출발을 뜻하며, 쌓였는지 녹았는지에 따라 풀이가 달라집니다.
+- [바다 꿈 해몽](https://freud-dream-diary.vercel.app/dream/sea.html): 바다 꿈은 넓은 가능성과 깊은 감정을 뜻하며, 잔잔한지 거친지가 핵심입니다.
+- [산 꿈 해몽](https://freud-dream-diary.vercel.app/dream/mountain.html): 산 꿈은 목표와 지위를 뜻하며, 오르는지 내려오는지로 풀이합니다.
+- [나무 꿈 해몽](https://freud-dream-diary.vercel.app/dream/tree.html): 나무 꿈은 집안과 성장, 의지할 사람을 뜻하며 뿌리와 잎의 상태를 봅니다.
+- [벌거벗는 꿈 해몽](https://freud-dream-diary.vercel.app/dream/naked.html): 벌거벗는 꿈은 감추던 것이 드러날까 걱정하는, 전 세계에서 흔한 꿈입니다.
+- [아프거나 수술하는 꿈 해몽](https://freud-dream-diary.vercel.app/dream/surgery.html): 아프거나 수술하는 꿈은 고쳐야 할 문제와 회복에 대한 바람을 뜻합니다.
+- [키스하는 꿈 해몽](https://freud-dream-diary.vercel.app/dream/kiss.html): 키스하는 꿈은 가까워지고 싶은 마음이나 소식과 약속을 뜻합니다.
+- [조상 꿈 해몽](https://freud-dream-diary.vercel.app/dream/ancestor.html): 조상 꿈은 보살핌과 당부를 뜻하며, 표정이 밝은지 어두운지로 풀이합니다.
+- [대통령 꿈 해몽](https://freud-dream-diary.vercel.app/dream/president.html): 대통령 꿈은 명예와 인정을 뜻하는 길몽으로, 만남의 방식이 핵심입니다.
+- [연예인 꿈 해몽](https://freud-dream-diary.vercel.app/dream/celebrity.html): 연예인 꿈은 동경하는 모습과 주목받고 싶은 마음을 비추는 꿈입니다.
+- [부모님 꿈 해몽](https://freud-dream-diary.vercel.app/dream/parents.html): 부모님 꿈은 보호와 기대, 독립에 대한 마음을 비추는 꿈입니다.
+- [바람피우는 꿈 해몽](https://freud-dream-diary.vercel.app/dream/cheating.html): 바람피우는 꿈은 외도의 증거가 아니라 관계에 대한 불안을 비추는 꿈입니다.
+- [금·반지 꿈 해몽](https://freud-dream-diary.vercel.app/dream/gold.html): 금과 반지 꿈은 귀한 인연과 약속을 뜻하며, 얻는지 잃는지에 따라 풀이합니다.
+- [과일 꿈 해몽](https://freud-dream-diary.vercel.app/dream/fruit.html): 과일 꿈은 노력의 결실과 태몽을 뜻하며, 익었는지 덜 익었는지를 봅니다.
+- [밥·음식 꿈 해몽](https://freud-dream-diary.vercel.app/dream/food.html): 음식 꿈은 맡은 일과 만족을 뜻하며, 맛있게 먹었는지가 중요합니다.
+- [복권 당첨 꿈 해몽](https://freud-dream-diary.vercel.app/dream/lottery.html): 복권에 당첨되는 꿈은 큰 변화에 대한 바람을 비추며, 당첨을 예고하지 않습니다.
+- [화장실 꿈 해몽](https://freud-dream-diary.vercel.app/dream/toilet.html): 화장실 꿈은 해소와 사생활을 뜻하며, 실제 요의가 원인일 때도 많습니다.
+- [군대 다시 가는 꿈 해몽](https://freud-dream-diary.vercel.app/dream/army.html): 군대에 다시 가는 꿈은 자유를 빼앗긴 느낌과 책임의 무게를 비추는 꿈입니다.
+- [지각하는 꿈 해몽](https://freud-dream-diary.vercel.app/dream/late.html): 지각하는 꿈은 기회를 놓칠까 하는 걱정과 빠듯한 일정을 비추는 꿈입니다.
+- [엘리베이터 꿈 해몽](https://freud-dream-diary.vercel.app/dream/elevator.html): 엘리베이터 꿈은 내 힘으로 조절하기 어려운 오르내림을 비추는 꿈입니다.
+- [계단 꿈 해몽](https://freud-dream-diary.vercel.app/dream/stairs.html): 계단 꿈은 한 단계씩 나아가는 노력을 뜻하며, 숨이 찼는지가 단서입니다.
+- [전화·휴대폰 꿈 해몽](https://freud-dream-diary.vercel.app/dream/phone.html): 휴대폰 꿈은 연결과 단절을 뜻하며, 말이 전해졌는지가 핵심입니다.
+- [저승사자 꿈 해몽](https://freud-dream-diary.vercel.app/dream/reaper.html): 저승사자 꿈은 두려움과 큰 전환을 비추는 꿈으로, 죽음을 예고하지 않습니다.
+- [살인하는 꿈 해몽](https://freud-dream-diary.vercel.app/dream/murder.html): 살인하는 꿈은 끊어 내고 싶은 문제나 억눌린 분노를 비추는 꿈입니다.
+- [싸우는 꿈 해몽](https://freud-dream-diary.vercel.app/dream/fight.html): 싸우는 꿈은 하지 못한 말과 마음의 갈등을 비추는 꿈입니다.
+- [도둑 꿈 해몽](https://freud-dream-diary.vercel.app/dream/thief.html): 도둑 꿈은 빼앗길까 두려운 것과 지키고 싶은 경계를 비추는 꿈입니다.
+
+## 상황별 장면
+- [뱀에게 물리는 꿈](https://freud-dream-diary.vercel.app/scene/snake-bite.html): 뱀에게 물리는 꿈은 구설과 갈등을 조심하라는 풀이와, 뜻밖의 이득이나 태몽이라는 풀이가 함께 전해집니다.
+- [흰 뱀·큰 구렁이가 나오는 꿈](https://freud-dream-diary.vercel.app/scene/white-snake.html): 흰 뱀과 큰 구렁이는 뱀 꿈 가운데서도 귀하게 여겨져 재물과 태몽의 상징으로 풀이합니다.
+- [뱀이 여러 마리 나오는 꿈](https://freud-dream-diary.vercel.app/scene/many-snakes.html): 여러 마리의 뱀은 복이 겹친다는 풀이와 근심이 얽힌다는 풀이가 갈리는 장면입니다.
+- [돈을 줍는 꿈](https://freud-dream-diary.vercel.app/scene/pick-up-money.html): 돈을 줍는 꿈은 작은 행운과 소식으로 풀이하지만, 액수와 떳떳함에 따라 느낌이 달라집니다.
+- [앞니가 빠지는 꿈](https://freud-dream-diary.vercel.app/scene/front-teeth.html): 앞니가 빠지는 꿈은 가까운 사람의 일이나 체면에 대한 걱정으로 풀이합니다.
+- [이가 한꺼번에 빠지는 꿈](https://freud-dream-diary.vercel.app/scene/all-teeth.html): 이가 우수수 빠지는 꿈은 큰 변화를 뜻하며, 한꺼번에 많은 것을 잃을까 하는 걱정을 비춥니다.
+- [돼지가 집에 들어오는 꿈](https://freud-dream-diary.vercel.app/scene/pig-in-house.html): 돼지가 집으로 들어오는 꿈은 재물이 들어온다고 풀이하는 대표적인 길몽입니다.
+- [용이 하늘로 오르는 꿈](https://freud-dream-diary.vercel.app/scene/dragon-rise.html): 용이 하늘로 오르는 꿈은 큰 성취와 명예를 뜻하는 으뜸 길몽으로 풀이합니다.
+- [맑은 물이 나오는 꿈](https://freud-dream-diary.vercel.app/scene/clear-water.html): 맑은 물은 재물과 건강, 순조로움을 뜻하는 좋은 꿈으로 풀이합니다.
+- [집에 불이 나는 꿈](https://freud-dream-diary.vercel.app/scene/house-fire.html): 집에 불이 나는 꿈은 살림이 불같이 일어난다고 풀이하며, 사고의 예고로 보지 않습니다.
+- [부모님이 돌아가시는 꿈](https://freud-dream-diary.vercel.app/scene/parent-dies.html): 부모님이 돌아가시는 꿈은 장수로 뒤집어 풀거나, 독립과 관계 변화의 꿈으로 읽습니다.
+- [내가 죽는 꿈](https://freud-dream-diary.vercel.app/scene/my-death.html): 내가 죽는 꿈은 묵은 일이 끝나고 새로 시작되는 길몽으로 풀이하는 경우가 많습니다.
+- [돌아가신 분이 살아 돌아오는 꿈](https://freud-dream-diary.vercel.app/scene/dead-return.html): 돌아가신 분이 살아 돌아오는 꿈은 그리움과 위로의 꿈이며, 표정과 말이 풀이의 중심입니다.
+- [임신하는 꿈](https://freud-dream-diary.vercel.app/scene/pregnancy.html): 임신하는 꿈은 새로운 일이나 재물을 품은 것으로 풀이하며, 실제 임신을 알려 주지 않습니다.
+- [큰 물고기를 잡는 꿈](https://freud-dream-diary.vercel.app/scene/big-fish.html): 큰 물고기를 잡는 꿈은 공들인 일의 큰 결실이나 태몽으로 풀이합니다.
+- [머리카락을 자르는 꿈](https://freud-dream-diary.vercel.app/scene/haircut.html): 머리를 자르는 꿈은 인연과 과거를 정리하는 꿈이며, 스스로 잘랐는지가 중요합니다.
+- [전 애인과 다시 만나는 꿈](https://freud-dream-diary.vercel.app/scene/back-together.html): 전 애인과 다시 사귀는 꿈은 재회의 예고가 아니라 그 시절의 감정을 되짚는 꿈입니다.
+- [똥이 묻거나 만지는 꿈](https://freud-dream-diary.vercel.app/scene/poop-touch.html): 똥이 몸에 묻거나 손으로 만지는 꿈은 재물이 붙는다고 풀이하는 대표적인 길몽입니다.
+- [신발을 잃어버리고 찾는 꿈](https://freud-dream-diary.vercel.app/scene/lost-shoes.html): 신발을 잃어버리는 꿈은 관계와 자리에 대한 불안이며, 찾았는지에 따라 풀이가 달라집니다.
+- [가위눌리며 귀신을 보는 꿈](https://freud-dream-diary.vercel.app/scene/sleep-paralysis-dream.html): 몸이 움직이지 않고 귀신이 보였다면 가위눌림, 곧 수면마비일 가능성이 있습니다.
+
+## 읽을거리
+- [태몽은 왜 한국에서 유난히 많이 이야기될까](https://freud-dream-diary.vercel.app/read/taemong-culture.html): 태몽은 아이의 운명을 맞히는 꿈이라기보다, 가족이 새 식구를 맞이하며 함께 짓는 첫 이야기에 가깝습니다.
+- [같은 꿈을 자꾸 꾸는 이유와 기록하는 법](https://freud-dream-diary.vercel.app/read/recurring-dreams.html): 되풀이되는 꿈은 신비한 메시지라기보다 아직 정리되지 않은 감정이 비슷한 장면을 다시 빌려 쓰는 것으로 볼 수 있습니다.
+- [악몽은 왜 꾸고, 언제 도움이 필요할까](https://freud-dream-diary.vercel.app/read/nightmares-and-sleep.html): 악몽은 누구나 꾸지만, 잠을 방해하고 낮까지 힘들게 한다면 치료할 수 있는 문제입니다.
+- [가위눌림의 정체, 몸보다 정신이 먼저 깬 순간](https://freud-dream-diary.vercel.app/read/sleep-paralysis.html): 가위눌림은 귀신이 아니라 렘수면의 근육 풀림이 깬 뒤까지 잠깐 이어지는 현상으로, 대부분 저절로 풀립니다.
+- [비단 치마 한 벌로 산 꿈, 꿈을 사고판 사람들](https://freud-dream-diary.vercel.app/read/buying-dreams.html): 한국의 옛이야기에서 꿈은 물건처럼 사고팔 수 있었고, 산 사람이 그 복을 누렸습니다.
+- [기록으로 남은 한국의 꿈 다섯 가지](https://freud-dream-diary.vercel.app/read/dreams-in-history.html): 옛사람들의 꿈 기록을 보면 꿈 자체보다 '누가 어떻게 풀었는가'가 이야기를 바꾸었습니다.
+- [예지몽은 왜 맞는 것처럼 느껴질까](https://freud-dream-diary.vercel.app/read/why-prophetic.html): 맞은 꿈은 기억에 남고 맞지 않은 꿈은 잊히기 때문에, 우연도 예지처럼 느껴질 수 있습니다.
+- [돼지꿈을 꾸고 복권을 사면 확률이 오를까](https://freud-dream-diary.vercel.app/read/lottery-odds.html): 꿈은 복권을 살 이유가 될 수는 있어도 당첨 확률을 바꾸지는 못합니다.
+- [꿈을 더 잘 기억하는 아침 5분](https://freud-dream-diary.vercel.app/read/dream-memory.html): 꿈을 기억하지 못하는 것은 꾸지 않아서가 아니라 깨어나는 순간에 잡아 두지 못해서인 경우가 많습니다.
+- [꿈은 언제, 얼마나 꿀까](https://freud-dream-diary.vercel.app/read/when-we-dream.html): 꿈은 렘수면에서 가장 생생하지만 다른 단계에서도 꾸며, 새벽으로 갈수록 길고 또렷해집니다.
+- [프로이트와 융, 같은 꿈을 다르게 읽은 두 사람](https://freud-dream-diary.vercel.app/read/freud-and-jung.html): 프로이트는 꿈이 무엇을 숨기는지 물었고, 융은 꿈이 무엇을 보여 주려 하는지 물었습니다.
+- [그리운 사람이 꿈에 나온 날](https://freud-dream-diary.vercel.app/read/dreams-of-deceased.html): 떠난 사람이 나오는 꿈은 애도의 흔한 일부이며, 뜻을 맞히기보다 마음을 돌보는 데 쓰는 것이 좋습니다.
+- [꿈인 줄 아는 꿈, 자각몽 이야기](https://freud-dream-diary.vercel.app/read/lucid-dream.html): 자각몽은 꿈속에서 꿈임을 아는 상태로, 드문 능력이 아니지만 잠을 줄여 가며 연습할 일은 아닙니다.
+- [꿈은 흑백일까 컬러일까](https://freud-dream-diary.vercel.app/read/color-of-dreams.html): 흑백 꿈이 많다고 여기던 시대가 있었지만, 흑백 텔레비전의 영향이라는 설명이 유력합니다.
+- [아이가 무서운 꿈을 꾸었을 때 부모가 할 일](https://freud-dream-diary.vercel.app/read/child-nightmares.html): 악몽을 꾼 아이에게는 풀이보다 안심이 먼저이고, 야경증은 깨우지 말고 지켜보는 것이 원칙입니다.
+- [태몽 상징 모음](https://freud-dream-diary.vercel.app/taemong.html)
+- [악몽과 잠 때문에 힘들 때](https://freud-dream-diary.vercel.app/nightmare.html)
 
 ## 도구와 이론
-- [꿈 일기](https://freud-dream-diary.vercel.app/diary.html): 꿈 기록, 달력, 패턴 통계, 꿈 해몽 기록지 PDF
-- [이론 노트](https://freud-dream-diary.vercel.app/theory/index.html): 압축·전치·소원성취·낮의 잔재 등 프로이트 꿈 이론 정리
-- [전체 목록](https://freud-dream-diary.vercel.app/symbols.html): 카테고리별 꿈해몽 목록
-- [맞춤 해석기](https://freud-dream-diary.vercel.app/interpreter.html): 꿈의 장면, 감정, 최근 상황을 고르면 질문형 해석 제공
-- [해몽 읽는 법](https://freud-dream-diary.vercel.app/guide.html): 해몽을 안전하게 읽는 다섯 단계
-
-## 사이트 정보
-- [소개](https://freud-dream-diary.vercel.app/about.html)
-- [편집 방침](https://freud-dream-diary.vercel.app/editorial.html)
+- [30초 꿈 찾기](https://freud-dream-diary.vercel.app/find.html)
+- [맞춤 해석기](https://freud-dream-diary.vercel.app/interpreter.html)
+- [꿈 조합 해석](https://freud-dream-diary.vercel.app/combine.html)
+- [자유연상 안내](https://freud-dream-diary.vercel.app/associate.html)
+- [꿈 일기](https://freud-dream-diary.vercel.app/diary.html)
+- [이론 노트](https://freud-dream-diary.vercel.app/theory/index.html)
+- [쉬운 말 풀이](https://freud-dream-diary.vercel.app/glossary.html)
+- [해몽 읽는 법](https://freud-dream-diary.vercel.app/guide.html)
 - [참고 출처](https://freud-dream-diary.vercel.app/sources.html)
-- [문의](https://freud-dream-diary.vercel.app/contact.html)
+- [편집 방침](https://freud-dream-diary.vercel.app/editorial.html)

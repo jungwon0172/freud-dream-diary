@@ -1,47 +1,124 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
-  <url><loc>https://freud-dream-diary.vercel.app/</loc><lastmod>2026-10-31</lastmod><changefreq>weekly</changefreq><priority>1.0</priority></url>
-  <url><loc>https://freud-dream-diary.vercel.app/symbols.html</loc><lastmod>2026-10-31</lastmod><changefreq>monthly</changefreq><priority>0.7</priority></url>
-  <url><loc>https://freud-dream-diary.vercel.app/interpreter.html</loc><lastmod>2026-10-31</lastmod><changefreq>monthly</changefreq><priority>0.7</priority></url>
-  <url><loc>https://freud-dream-diary.vercel.app/guide.html</loc><lastmod>2026-10-31</lastmod><changefreq>monthly</changefreq><priority>0.7</priority></url>
-  <url><loc>https://freud-dream-diary.vercel.app/diary.html</loc><lastmod>2026-10-31</lastmod><changefreq>monthly</changefreq><priority>0.7</priority></url>
-  <url><loc>https://freud-dream-diary.vercel.app/theory/index.html</loc><lastmod>2026-10-31</lastmod><changefreq>monthly</changefreq><priority>0.7</priority></url>
-  <url><loc>https://freud-dream-diary.vercel.app/theory/condensation.html</loc><lastmod>2026-10-31</lastmod><changefreq>monthly</changefreq><priority>0.7</priority></url>
-  <url><loc>https://freud-dream-diary.vercel.app/theory/displacement.html</loc><lastmod>2026-10-31</lastmod><changefreq>monthly</changefreq><priority>0.7</priority></url>
-  <url><loc>https://freud-dream-diary.vercel.app/theory/wish-fulfillment.html</loc><lastmod>2026-10-31</lastmod><changefreq>monthly</changefreq><priority>0.7</priority></url>
-  <url><loc>https://freud-dream-diary.vercel.app/theory/day-residue.html</loc><lastmod>2026-10-31</lastmod><changefreq>monthly</changefreq><priority>0.7</priority></url>
-  <url><loc>https://freud-dream-diary.vercel.app/about.html</loc><lastmod>2026-10-31</lastmod><changefreq>monthly</changefreq><priority>0.7</priority></url>
-  <url><loc>https://freud-dream-diary.vercel.app/editorial.html</loc><lastmod>2026-10-31</lastmod><changefreq>monthly</changefreq><priority>0.7</priority></url>
-  <url><loc>https://freud-dream-diary.vercel.app/sources.html</loc><lastmod>2026-10-31</lastmod><changefreq>monthly</changefreq><priority>0.7</priority></url>
-  <url><loc>https://freud-dream-diary.vercel.app/contact.html</loc><lastmod>2026-10-31</lastmod><changefreq>monthly</changefreq><priority>0.7</priority></url>
-  <url><loc>https://freud-dream-diary.vercel.app/privacy.html</loc><lastmod>2026-10-31</lastmod><changefreq>monthly</changefreq><priority>0.7</priority></url>
-  <url><loc>https://freud-dream-diary.vercel.app/terms.html</loc><lastmod>2026-10-31</lastmod><changefreq>monthly</changefreq><priority>0.7</priority></url>
-  <url><loc>https://freud-dream-diary.vercel.app/dream/snake.html</loc><lastmod>2026-10-31</lastmod><changefreq>monthly</changefreq><priority>0.7</priority></url>
-  <url><loc>https://freud-dream-diary.vercel.app/dream/money.html</loc><lastmod>2026-10-31</lastmod><changefreq>monthly</changefreq><priority>0.7</priority></url>
-  <url><loc>https://freud-dream-diary.vercel.app/dream/teeth.html</loc><lastmod>2026-10-31</lastmod><changefreq>monthly</changefreq><priority>0.7</priority></url>
-  <url><loc>https://freud-dream-diary.vercel.app/dream/water.html</loc><lastmod>2026-10-31</lastmod><changefreq>monthly</changefreq><priority>0.7</priority></url>
-  <url><loc>https://freud-dream-diary.vercel.app/dream/fire.html</loc><lastmod>2026-10-31</lastmod><changefreq>monthly</changefreq><priority>0.7</priority></url>
-  <url><loc>https://freud-dream-diary.vercel.app/dream/blood.html</loc><lastmod>2026-10-31</lastmod><changefreq>monthly</changefreq><priority>0.7</priority></url>
-  <url><loc>https://freud-dream-diary.vercel.app/dream/death.html</loc><lastmod>2026-10-31</lastmod><changefreq>monthly</changefreq><priority>0.7</priority></url>
-  <url><loc>https://freud-dream-diary.vercel.app/dream/baby.html</loc><lastmod>2026-10-31</lastmod><changefreq>monthly</changefreq><priority>0.7</priority></url>
-  <url><loc>https://freud-dream-diary.vercel.app/dream/pig.html</loc><lastmod>2026-10-31</lastmod><changefreq>monthly</changefreq><priority>0.7</priority></url>
-  <url><loc>https://freud-dream-diary.vercel.app/dream/dragon.html</loc><lastmod>2026-10-31</lastmod><changefreq>monthly</changefreq><priority>0.7</priority></url>
-  <url><loc>https://freud-dream-diary.vercel.app/dream/flying.html</loc><lastmod>2026-10-31</lastmod><changefreq>monthly</changefreq><priority>0.7</priority></url>
-  <url><loc>https://freud-dream-diary.vercel.app/dream/falling.html</loc><lastmod>2026-10-31</lastmod><changefreq>monthly</changefreq><priority>0.7</priority></url>
-  <url><loc>https://freud-dream-diary.vercel.app/dream/chasing.html</loc><lastmod>2026-10-31</lastmod><changefreq>monthly</changefreq><priority>0.7</priority></url>
-  <url><loc>https://freud-dream-diary.vercel.app/dream/exam.html</loc><lastmod>2026-10-31</lastmod><changefreq>monthly</changefreq><priority>0.7</priority></url>
-  <url><loc>https://freud-dream-diary.vercel.app/dream/wedding.html</loc><lastmod>2026-10-31</lastmod><changefreq>monthly</changefreq><priority>0.7</priority></url>
-  <url><loc>https://freud-dream-diary.vercel.app/dream/ex.html</loc><lastmod>2026-10-31</lastmod><changefreq>monthly</changefreq><priority>0.7</priority></url>
-  <url><loc>https://freud-dream-diary.vercel.app/dream/hair.html</loc><lastmod>2026-10-31</lastmod><changefreq>monthly</changefreq><priority>0.7</priority></url>
-  <url><loc>https://freud-dream-diary.vercel.app/dream/poop.html</loc><lastmod>2026-10-31</lastmod><changefreq>monthly</changefreq><priority>0.7</priority></url>
-  <url><loc>https://freud-dream-diary.vercel.app/dream/fish.html</loc><lastmod>2026-10-31</lastmod><changefreq>monthly</changefreq><priority>0.7</priority></url>
-  <url><loc>https://freud-dream-diary.vercel.app/dream/house.html</loc><lastmod>2026-10-31</lastmod><changefreq>monthly</changefreq><priority>0.7</priority></url>
-  <url><loc>https://freud-dream-diary.vercel.app/dream/car_accident.html</loc><lastmod>2026-10-31</lastmod><changefreq>monthly</changefreq><priority>0.7</priority></url>
-  <url><loc>https://freud-dream-diary.vercel.app/dream/ghost.html</loc><lastmod>2026-10-31</lastmod><changefreq>monthly</changefreq><priority>0.7</priority></url>
-  <url><loc>https://freud-dream-diary.vercel.app/dream/school.html</loc><lastmod>2026-10-31</lastmod><changefreq>monthly</changefreq><priority>0.7</priority></url>
-  <url><loc>https://freud-dream-diary.vercel.app/dream/flower.html</loc><lastmod>2026-10-31</lastmod><changefreq>monthly</changefreq><priority>0.7</priority></url>
-  <url><loc>https://freud-dream-diary.vercel.app/dream/cry.html</loc><lastmod>2026-10-31</lastmod><changefreq>monthly</changefreq><priority>0.7</priority></url>
-  <url><loc>https://freud-dream-diary.vercel.app/dream/lost.html</loc><lastmod>2026-10-31</lastmod><changefreq>monthly</changefreq><priority>0.7</priority></url>
-  <url><loc>https://freud-dream-diary.vercel.app/dream/spider.html</loc><lastmod>2026-10-31</lastmod><changefreq>monthly</changefreq><priority>0.7</priority></url>
-  <url><loc>https://freud-dream-diary.vercel.app/dream/shoes.html</loc><lastmod>2026-10-31</lastmod><changefreq>monthly</changefreq><priority>0.7</priority></url>
+<url><loc>https://freud-dream-diary.vercel.app/</loc><lastmod>2026-12-25</lastmod></url>
+<url><loc>https://freud-dream-diary.vercel.app/about.html</loc><lastmod>2026-12-25</lastmod></url>
+<url><loc>https://freud-dream-diary.vercel.app/associate.html</loc><lastmod>2026-12-25</lastmod></url>
+<url><loc>https://freud-dream-diary.vercel.app/combine.html</loc><lastmod>2026-12-25</lastmod></url>
+<url><loc>https://freud-dream-diary.vercel.app/contact.html</loc><lastmod>2026-12-25</lastmod></url>
+<url><loc>https://freud-dream-diary.vercel.app/diary.html</loc><lastmod>2026-12-25</lastmod></url>
+<url><loc>https://freud-dream-diary.vercel.app/editorial.html</loc><lastmod>2026-12-25</lastmod></url>
+<url><loc>https://freud-dream-diary.vercel.app/find.html</loc><lastmod>2026-12-25</lastmod></url>
+<url><loc>https://freud-dream-diary.vercel.app/glossary.html</loc><lastmod>2026-12-25</lastmod></url>
+<url><loc>https://freud-dream-diary.vercel.app/guide.html</loc><lastmod>2026-12-25</lastmod></url>
+<url><loc>https://freud-dream-diary.vercel.app/interpreter.html</loc><lastmod>2026-12-25</lastmod></url>
+<url><loc>https://freud-dream-diary.vercel.app/nightmare.html</loc><lastmod>2026-12-25</lastmod></url>
+<url><loc>https://freud-dream-diary.vercel.app/privacy.html</loc><lastmod>2026-12-25</lastmod></url>
+<url><loc>https://freud-dream-diary.vercel.app/sources.html</loc><lastmod>2026-12-25</lastmod></url>
+<url><loc>https://freud-dream-diary.vercel.app/symbols.html</loc><lastmod>2026-12-25</lastmod></url>
+<url><loc>https://freud-dream-diary.vercel.app/taemong.html</loc><lastmod>2026-12-25</lastmod></url>
+<url><loc>https://freud-dream-diary.vercel.app/terms.html</loc><lastmod>2026-12-25</lastmod></url>
+<url><loc>https://freud-dream-diary.vercel.app/dream/ancestor.html</loc><lastmod>2026-12-25</lastmod></url>
+<url><loc>https://freud-dream-diary.vercel.app/dream/army.html</loc><lastmod>2026-12-25</lastmod></url>
+<url><loc>https://freud-dream-diary.vercel.app/dream/baby.html</loc><lastmod>2026-12-25</lastmod></url>
+<url><loc>https://freud-dream-diary.vercel.app/dream/bird.html</loc><lastmod>2026-12-25</lastmod></url>
+<url><loc>https://freud-dream-diary.vercel.app/dream/blood.html</loc><lastmod>2026-12-25</lastmod></url>
+<url><loc>https://freud-dream-diary.vercel.app/dream/bug.html</loc><lastmod>2026-12-25</lastmod></url>
+<url><loc>https://freud-dream-diary.vercel.app/dream/car_accident.html</loc><lastmod>2026-12-25</lastmod></url>
+<url><loc>https://freud-dream-diary.vercel.app/dream/cat.html</loc><lastmod>2026-12-25</lastmod></url>
+<url><loc>https://freud-dream-diary.vercel.app/dream/celebrity.html</loc><lastmod>2026-12-25</lastmod></url>
+<url><loc>https://freud-dream-diary.vercel.app/dream/chasing.html</loc><lastmod>2026-12-25</lastmod></url>
+<url><loc>https://freud-dream-diary.vercel.app/dream/cheating.html</loc><lastmod>2026-12-25</lastmod></url>
+<url><loc>https://freud-dream-diary.vercel.app/dream/cow.html</loc><lastmod>2026-12-25</lastmod></url>
+<url><loc>https://freud-dream-diary.vercel.app/dream/cry.html</loc><lastmod>2026-12-25</lastmod></url>
+<url><loc>https://freud-dream-diary.vercel.app/dream/death.html</loc><lastmod>2026-12-25</lastmod></url>
+<url><loc>https://freud-dream-diary.vercel.app/dream/dog.html</loc><lastmod>2026-12-25</lastmod></url>
+<url><loc>https://freud-dream-diary.vercel.app/dream/dragon.html</loc><lastmod>2026-12-25</lastmod></url>
+<url><loc>https://freud-dream-diary.vercel.app/dream/earthquake.html</loc><lastmod>2026-12-25</lastmod></url>
+<url><loc>https://freud-dream-diary.vercel.app/dream/elevator.html</loc><lastmod>2026-12-25</lastmod></url>
+<url><loc>https://freud-dream-diary.vercel.app/dream/ex.html</loc><lastmod>2026-12-25</lastmod></url>
+<url><loc>https://freud-dream-diary.vercel.app/dream/exam.html</loc><lastmod>2026-12-25</lastmod></url>
+<url><loc>https://freud-dream-diary.vercel.app/dream/falling.html</loc><lastmod>2026-12-25</lastmod></url>
+<url><loc>https://freud-dream-diary.vercel.app/dream/fight.html</loc><lastmod>2026-12-25</lastmod></url>
+<url><loc>https://freud-dream-diary.vercel.app/dream/fire.html</loc><lastmod>2026-12-25</lastmod></url>
+<url><loc>https://freud-dream-diary.vercel.app/dream/fish.html</loc><lastmod>2026-12-25</lastmod></url>
+<url><loc>https://freud-dream-diary.vercel.app/dream/flower.html</loc><lastmod>2026-12-25</lastmod></url>
+<url><loc>https://freud-dream-diary.vercel.app/dream/flying.html</loc><lastmod>2026-12-25</lastmod></url>
+<url><loc>https://freud-dream-diary.vercel.app/dream/food.html</loc><lastmod>2026-12-25</lastmod></url>
+<url><loc>https://freud-dream-diary.vercel.app/dream/fruit.html</loc><lastmod>2026-12-25</lastmod></url>
+<url><loc>https://freud-dream-diary.vercel.app/dream/ghost.html</loc><lastmod>2026-12-25</lastmod></url>
+<url><loc>https://freud-dream-diary.vercel.app/dream/gold.html</loc><lastmod>2026-12-25</lastmod></url>
+<url><loc>https://freud-dream-diary.vercel.app/dream/hair.html</loc><lastmod>2026-12-25</lastmod></url>
+<url><loc>https://freud-dream-diary.vercel.app/dream/house.html</loc><lastmod>2026-12-25</lastmod></url>
+<url><loc>https://freud-dream-diary.vercel.app/dream/kiss.html</loc><lastmod>2026-12-25</lastmod></url>
+<url><loc>https://freud-dream-diary.vercel.app/dream/late.html</loc><lastmod>2026-12-25</lastmod></url>
+<url><loc>https://freud-dream-diary.vercel.app/dream/lost.html</loc><lastmod>2026-12-25</lastmod></url>
+<url><loc>https://freud-dream-diary.vercel.app/dream/lottery.html</loc><lastmod>2026-12-25</lastmod></url>
+<url><loc>https://freud-dream-diary.vercel.app/dream/money.html</loc><lastmod>2026-12-25</lastmod></url>
+<url><loc>https://freud-dream-diary.vercel.app/dream/mountain.html</loc><lastmod>2026-12-25</lastmod></url>
+<url><loc>https://freud-dream-diary.vercel.app/dream/murder.html</loc><lastmod>2026-12-25</lastmod></url>
+<url><loc>https://freud-dream-diary.vercel.app/dream/naked.html</loc><lastmod>2026-12-25</lastmod></url>
+<url><loc>https://freud-dream-diary.vercel.app/dream/parents.html</loc><lastmod>2026-12-25</lastmod></url>
+<url><loc>https://freud-dream-diary.vercel.app/dream/phone.html</loc><lastmod>2026-12-25</lastmod></url>
+<url><loc>https://freud-dream-diary.vercel.app/dream/pig.html</loc><lastmod>2026-12-25</lastmod></url>
+<url><loc>https://freud-dream-diary.vercel.app/dream/poop.html</loc><lastmod>2026-12-25</lastmod></url>
+<url><loc>https://freud-dream-diary.vercel.app/dream/president.html</loc><lastmod>2026-12-25</lastmod></url>
+<url><loc>https://freud-dream-diary.vercel.app/dream/rain.html</loc><lastmod>2026-12-25</lastmod></url>
+<url><loc>https://freud-dream-diary.vercel.app/dream/rat.html</loc><lastmod>2026-12-25</lastmod></url>
+<url><loc>https://freud-dream-diary.vercel.app/dream/reaper.html</loc><lastmod>2026-12-25</lastmod></url>
+<url><loc>https://freud-dream-diary.vercel.app/dream/school.html</loc><lastmod>2026-12-25</lastmod></url>
+<url><loc>https://freud-dream-diary.vercel.app/dream/sea.html</loc><lastmod>2026-12-25</lastmod></url>
+<url><loc>https://freud-dream-diary.vercel.app/dream/shoes.html</loc><lastmod>2026-12-25</lastmod></url>
+<url><loc>https://freud-dream-diary.vercel.app/dream/snake.html</loc><lastmod>2026-12-25</lastmod></url>
+<url><loc>https://freud-dream-diary.vercel.app/dream/snow.html</loc><lastmod>2026-12-25</lastmod></url>
+<url><loc>https://freud-dream-diary.vercel.app/dream/spider.html</loc><lastmod>2026-12-25</lastmod></url>
+<url><loc>https://freud-dream-diary.vercel.app/dream/stairs.html</loc><lastmod>2026-12-25</lastmod></url>
+<url><loc>https://freud-dream-diary.vercel.app/dream/surgery.html</loc><lastmod>2026-12-25</lastmod></url>
+<url><loc>https://freud-dream-diary.vercel.app/dream/teeth.html</loc><lastmod>2026-12-25</lastmod></url>
+<url><loc>https://freud-dream-diary.vercel.app/dream/thief.html</loc><lastmod>2026-12-25</lastmod></url>
+<url><loc>https://freud-dream-diary.vercel.app/dream/tiger.html</loc><lastmod>2026-12-25</lastmod></url>
+<url><loc>https://freud-dream-diary.vercel.app/dream/toilet.html</loc><lastmod>2026-12-25</lastmod></url>
+<url><loc>https://freud-dream-diary.vercel.app/dream/tree.html</loc><lastmod>2026-12-25</lastmod></url>
+<url><loc>https://freud-dream-diary.vercel.app/dream/water.html</loc><lastmod>2026-12-25</lastmod></url>
+<url><loc>https://freud-dream-diary.vercel.app/dream/wedding.html</loc><lastmod>2026-12-25</lastmod></url>
+<url><loc>https://freud-dream-diary.vercel.app/read/buying-dreams.html</loc><lastmod>2026-12-25</lastmod></url>
+<url><loc>https://freud-dream-diary.vercel.app/read/child-nightmares.html</loc><lastmod>2026-12-25</lastmod></url>
+<url><loc>https://freud-dream-diary.vercel.app/read/color-of-dreams.html</loc><lastmod>2026-12-25</lastmod></url>
+<url><loc>https://freud-dream-diary.vercel.app/read/dream-memory.html</loc><lastmod>2026-12-25</lastmod></url>
+<url><loc>https://freud-dream-diary.vercel.app/read/dreams-in-history.html</loc><lastmod>2026-12-25</lastmod></url>
+<url><loc>https://freud-dream-diary.vercel.app/read/dreams-of-deceased.html</loc><lastmod>2026-12-25</lastmod></url>
+<url><loc>https://freud-dream-diary.vercel.app/read/freud-and-jung.html</loc><lastmod>2026-12-25</lastmod></url>
+<url><loc>https://freud-dream-diary.vercel.app/read/index.html</loc><lastmod>2026-12-25</lastmod></url>
+<url><loc>https://freud-dream-diary.vercel.app/read/lottery-odds.html</loc><lastmod>2026-12-25</lastmod></url>
+<url><loc>https://freud-dream-diary.vercel.app/read/lucid-dream.html</loc><lastmod>2026-12-25</lastmod></url>
+<url><loc>https://freud-dream-diary.vercel.app/read/nightmares-and-sleep.html</loc><lastmod>2026-12-25</lastmod></url>
+<url><loc>https://freud-dream-diary.vercel.app/read/recurring-dreams.html</loc><lastmod>2026-12-25</lastmod></url>
+<url><loc>https://freud-dream-diary.vercel.app/read/sleep-paralysis.html</loc><lastmod>2026-12-25</lastmod></url>
+<url><loc>https://freud-dream-diary.vercel.app/read/taemong-culture.html</loc><lastmod>2026-12-25</lastmod></url>
+<url><loc>https://freud-dream-diary.vercel.app/read/when-we-dream.html</loc><lastmod>2026-12-25</lastmod></url>
+<url><loc>https://freud-dream-diary.vercel.app/read/why-prophetic.html</loc><lastmod>2026-12-25</lastmod></url>
+<url><loc>https://freud-dream-diary.vercel.app/scene/all-teeth.html</loc><lastmod>2026-12-25</lastmod></url>
+<url><loc>https://freud-dream-diary.vercel.app/scene/back-together.html</loc><lastmod>2026-12-25</lastmod></url>
+<url><loc>https://freud-dream-diary.vercel.app/scene/big-fish.html</loc><lastmod>2026-12-25</lastmod></url>
+<url><loc>https://freud-dream-diary.vercel.app/scene/clear-water.html</loc><lastmod>2026-12-25</lastmod></url>
+<url><loc>https://freud-dream-diary.vercel.app/scene/dead-return.html</loc><lastmod>2026-12-25</lastmod></url>
+<url><loc>https://freud-dream-diary.vercel.app/scene/dragon-rise.html</loc><lastmod>2026-12-25</lastmod></url>
+<url><loc>https://freud-dream-diary.vercel.app/scene/front-teeth.html</loc><lastmod>2026-12-25</lastmod></url>
+<url><loc>https://freud-dream-diary.vercel.app/scene/haircut.html</loc><lastmod>2026-12-25</lastmod></url>
+<url><loc>https://freud-dream-diary.vercel.app/scene/house-fire.html</loc><lastmod>2026-12-25</lastmod></url>
+<url><loc>https://freud-dream-diary.vercel.app/scene/lost-shoes.html</loc><lastmod>2026-12-25</lastmod></url>
+<url><loc>https://freud-dream-diary.vercel.app/scene/many-snakes.html</loc><lastmod>2026-12-25</lastmod></url>
+<url><loc>https://freud-dream-diary.vercel.app/scene/my-death.html</loc><lastmod>2026-12-25</lastmod></url>
+<url><loc>https://freud-dream-diary.vercel.app/scene/parent-dies.html</loc><lastmod>2026-12-25</lastmod></url>
+<url><loc>https://freud-dream-diary.vercel.app/scene/pick-up-money.html</loc><lastmod>2026-12-25</lastmod></url>
+<url><loc>https://freud-dream-diary.vercel.app/scene/pig-in-house.html</loc><lastmod>2026-12-25</lastmod></url>
+<url><loc>https://freud-dream-diary.vercel.app/scene/poop-touch.html</loc><lastmod>2026-12-25</lastmod></url>
+<url><loc>https://freud-dream-diary.vercel.app/scene/pregnancy.html</loc><lastmod>2026-12-25</lastmod></url>
+<url><loc>https://freud-dream-diary.vercel.app/scene/sleep-paralysis-dream.html</loc><lastmod>2026-12-25</lastmod></url>
+<url><loc>https://freud-dream-diary.vercel.app/scene/snake-bite.html</loc><lastmod>2026-12-25</lastmod></url>
+<url><loc>https://freud-dream-diary.vercel.app/scene/white-snake.html</loc><lastmod>2026-12-25</lastmod></url>
+<url><loc>https://freud-dream-diary.vercel.app/theory/condensation.html</loc><lastmod>2026-12-25</lastmod></url>
+<url><loc>https://freud-dream-diary.vercel.app/theory/day-residue.html</loc><lastmod>2026-12-25</lastmod></url>
+<url><loc>https://freud-dream-diary.vercel.app/theory/displacement.html</loc><lastmod>2026-12-25</lastmod></url>
+<url><loc>https://freud-dream-diary.vercel.app/theory/index.html</loc><lastmod>2026-12-25</lastmod></url>
+<url><loc>https://freud-dream-diary.vercel.app/theory/wish-fulfillment.html</loc><lastmod>2026-12-25</lastmod></url>
 </urlset>

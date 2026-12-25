@@ -1,0 +1,40 @@
+#정신분석 원저작
+freud1900|지그문트 프로이트, 『꿈의 해석』(Die Traumdeutung, 1900)|압축, 전치, 소원성취, 낮의 잔재, 시험 꿈과 전형적인 꿈, 6장 E절의 상징. 각 꿈의 '프로이트가 실제로 한 말'은 이 책의 장 표기를 따릅니다.|https://psychclassics.yorku.ca/Freud/Dreams/dreams6b.htm|영어 번역문(6장 일부)
+freud1905|지그문트 프로이트, 「한 히스테리 분석 단편」(1905, '도라' 사례)|불난 집 꿈의 사례.||
+freud1908|지그문트 프로이트, 「성격과 항문 성애」(Charakter und Analerotik, 1908)|돈과 배설물의 상징적 연결. 돈 꿈, 똥 꿈.||
+freud1909|지그문트 프로이트, 「다섯 살 어린이의 공포증 분석」(1909, '꼬마 한스' 사례)|동물이 두려움의 대상이 되는 사례.||
+freud1919|지그문트 프로이트, 「두려운 낯섦」(Das Unheimliche, 1919)|귀신 꿈.||
+freud1920|지그문트 프로이트, 『쾌락 원칙을 넘어서』(1920)|외상 꿈과 소원성취 이론의 한계.||
+abraham|카를 아브라함, 「꿈의 상징으로서의 거미」(1922)|거미 꿈.||
+jung1964|카를 구스타프 융 외, 『인간과 상징』(Man and His Symbols, 1964)|원형, 그림자, 보상. 각 꿈의 '융이라면' 칸은 융의 여러 저작에 나오는 생각을 이 사이트가 풀어 쓴 것입니다.||
+#꿈·수면 연구
+rozen|Rozen & Soffer-Dudek (2018), "Dreams of Teeth Falling Out", Frontiers in Psychology|대학생 210명 조사. 이 빠지는 꿈은 심리적 괴로움보다 아침의 치아 긴장감과 관련이 있었습니다.|https://pmc.ncbi.nlm.nih.gov/articles/PMC6168631|원문
+sharpless|Sharpless & Barber (2011), "Lifetime prevalence rates of sleep paralysis", Sleep Medicine Reviews|가위눌림을 겪은 비율. 일반인 7.6%, 학생 28.3%.|https://pmc.ncbi.nlm.nih.gov/articles/PMC3156892|원문
+saunders|Saunders 외 (2016), "Lucid dreaming incidence", Consciousness and Cognition|자각몽 경험 비율. 평생 한 번 이상 약 55%, 한 달에 한 번 이상 약 23%.||
+murzyn|Eva Murzyn (2008), "Do we only dream in colour?", Consciousness and Cognition|나이와 어린 시절의 화면에 따른 흑백 꿈의 비율.||
+schwitz|Eric Schwitzgebel (2002), "Why did we think we dreamed in black and white?", Studies in History and Philosophy of Science|흑백 꿈이라는 믿음의 역사.||
+schredl2018|Schredl & Göritz (2018), "Nightmare Themes", Journal of Clinical Sleep Medicine|악몽의 주제. 실패와 무력감, 신체적 공격, 사고, 쫓김, 건강과 죽음.|https://pmc.ncbi.nlm.nih.gov/articles/PMC5837849|원문
+schredl2010|Michael Schredl (2010), "Nightmare frequency and nightmare topics in a representative German sample"|독일 대표 표본에서 흔한 악몽. 추락, 추격, 마비, 지각, 가까운 사람의 죽음.|https://pubmed.ncbi.nlm.nih.gov/20229263|초록
+aasm|Morgenthaler 외 (2018), 미국수면의학회 악몽장애 치료 입장문|성인 악몽장애에 심상 시연 치료를 권고.|https://pubmed.ncbi.nlm.nih.gov/29852917|초록
+nielsen2003|Tore Nielsen 외 (2003), "The typical dreams of Canadian university students", Dreaming|흔한 꿈 주제 조사.||
+nielsen2005|Nielsen & Stenstrom (2005), "What are the memory sources of dreaming?", Nature|꿈의 기억 재료와 시간차 효과.||
+selterman|Selterman 외 (2014), "Dreaming of You", Social Psychological and Personality Science|연인이 나오는 꿈과 다음 날의 행동.||
+dement|Dement & Wolpert (1958), 수면 중 자극과 꿈 내용의 관계|잠자는 동안의 물, 소리, 빛이 꿈에 섞이는지 살핀 초기 실험.||
+fever|Schredl & Erlacher (2020), "Fever Dreams", Frontiers in Psychology|열이 날 때의 꿈.|https://pmc.ncbi.nlm.nih.gov/articles/PMC6997236|원문
+wright|호스피스 유가족의 꿈 조사 (2013), American Journal of Hospice and Palliative Medicine|고인이 나오는 꿈과 위로.|https://pubmed.ncbi.nlm.nih.gov/23449603|초록
+hobson|Hobson & McCarley (1977), "The brain as a dream state generator", American Journal of Psychiatry|활성화-통합 가설.||
+solms|Mark Solms (2000), "Dreaming and REM sleep are controlled by different brain mechanisms", Behavioral and Brain Sciences|꿈과 렘수면의 관계.||
+revonsuo|Antti Revonsuo (2000), "The reinterpretation of dreams", Behavioral and Brain Sciences|위협 시뮬레이션 이론.||
+walker|Walker & van der Helm (2009), "Overnight therapy?", Psychological Bulletin|수면과 감정 기억.||
+domhoff|G. William Domhoff (2003), The Scientific Study of Dreams, APA|꿈 내용 연구 개관.||
+schredlbook|Michael Schredl (2018), Researching Dreams, Palgrave Macmillan|꿈 연구 방법과 꿈 회상.||
+#한국의 꿈 문화
+encyk-dream|한국민족문화대백과사전, 「꿈」|해몽의 두 태도, 원성왕의 꿈, 『용재총화』의 세 유생 이야기.|https://encykorea.aks.ac.kr/Article/E0011278|사전 항목
+encyk-taemong|한국민족문화대백과사전, 「태몽」|태몽을 꾸는 사람, 남녀 상징의 분류와 지역 차이.|https://encykorea.aks.ac.kr/Article/E0058917|사전 항목
+encyk-guryeongi|한국민족문화대백과사전, 「구렁이」|집안의 재물을 지키는 업.|https://encykorea.aks.ac.kr/Article/E0005713|사전 항목
+encyk-munhui|한국민족문화대백과사전, 「문희매몽설화」|꿈을 산 문희 이야기.|https://encykorea.aks.ac.kr/Article/E0019810|사전 항목
+encyk-mongyu|한국민족문화대백과사전, 「몽유도원도」|1447년 안평대군의 꿈과 안견의 그림.|https://encykorea.aks.ac.kr/Article/E0018824|사전 항목
+encyk-muhak|한국민족문화대백과사전, 무학대사 설화|이성계의 꿈과 석왕사.|https://encykorea.aks.ac.kr/Article/E0019294|사전 항목
+encyk-kkum-novel|한국민족문화대백과사전, 「꿈」(이광수의 소설)|조신의 꿈을 바탕으로 한 소설.|https://encykorea.aks.ac.kr/Article/E0011279|사전 항목
+folk-pig|한국민속대백과사전, 「돼지꿈」|돼지꿈과 재물.|https://folkency.nfm.go.kr/topic/detail/5794|사전 항목
+lotto|로또 6/45의 경우의 수|45개 가운데 6개를 고르는 조합은 8,145,060가지입니다. 이 사이트가 직접 계산했습니다.||

@@ -1,0 +1,64 @@
+# slug|주제어|무리|누가·무엇(animal,person,thing,nature,me)|무슨 일(chase,lose,gain,move,meet,body,watch,test)|기분(fear,sad,shame,joy,confuse,calm)|검색어
+snake|변화와 끌림|threat|animal|chase,meet,watch|fear,joy,confuse|뱀,구렁이,독사,이무기
+money|안정과 인정|gain|thing|gain,lose|joy,sad,confuse|돈,지폐,동전,현금,지갑,수표
+teeth|힘과 체면|self|me|lose,body|fear,shame,sad|이빨,치아,앞니,어금니,송곳니,이가 빠,잇몸,이 빠지
+water|감정의 크기|feel|nature|body,move|fear,confuse|물,익사,홍수,물에 빠,수영,강물,호수,우물
+fire|열정과 분노|change|nature|watch,lose|fear,joy|불,화재,불길,연기,방화,불나
+blood|기운과 희생|self|me|body,watch|fear,joy|피,출혈,코피,피나,혈액
+death|끝과 새 출발|change|person|watch,lose|sad,fear|죽,사망,장례,장례식,돌아가,시체,부고
+baby|새로운 시작|change|person|meet,gain|joy,confuse|아기,임신,출산,낳,아이를 낳,태몽,갓난,신생아,애기
+pig|복과 풍요|gain|animal|gain,meet|joy|돼지,멧돼지,새끼돼지
+dragon|큰 뜻|gain|animal|watch,meet|joy,calm|용,여의주,청룡,황룡,승천
+flying|자유|path|me|move|joy,calm|날아,날았,하늘을 나,날개,나는 꿈
+falling|통제 잃음|threat|me|move,lose|fear|떨어지,추락,낭떠러지,절벽
+chasing|피하는 일|threat|person|chase|fear|쫓기,쫓아,도망,추격,스토커,숨는
+exam|평가|path|me|test|fear,shame|시험,수능,면접,답안,성적
+wedding|결합과 약속|tie|person|meet|joy,confuse|결혼,신부,신랑,드레스,청첩장,혼례
+ex|남은 감정|tie|person|meet|sad,confuse|전 애인,전남친,전여친,헤어진,옛 애인,전 남자친구,전 여자친구,첫사랑
+hair|겉모습과 기운|self|me|lose,body|shame,sad|머리카락,머리,탈모,미용실,삭발,흰머리,단발
+poop|묵은 것과 재물|gain|thing|gain,body|joy,shame|똥,대변,응가,변기,배설
+fish|노력의 결실|gain|animal|gain|joy|물고기,낚시,잉어,붕어,생선,고래,금붕어
+house|삶의 바탕|self|thing|move|confuse,calm,joy|집,이사,새집,아파트,방,집이 무너
+car_accident|방향과 속도|threat|thing|move,lose|fear|교통사고,차 사고,자동차,운전,브레이크,뺑소니,버스 사고
+ghost|못다 정리한 일|threat|person|chase,meet|fear|귀신,유령,악령,처녀귀신,악마,좀비
+school|지난 숙제|path|person|test,meet|confuse,shame,calm|학교,교실,학창시절,선생님,졸업,동창
+flower|피어남|tie|nature|gain,watch|joy,calm|꽃,장미,벚꽃,꽃다발,연꽃,화분
+cry|쏟아 냄|feel|me|body|sad,calm|우는,울었,울,눈물,오열,통곡
+lost|방향|path|me|move,lose|confuse,fear|길을 잃,길 잃,헤매,미아,미로
+spider|얽힘과 짜임|tie|animal|watch,meet|fear,confuse|거미,거미줄,왕거미
+shoes|설 자리|self|thing|lose|confuse,shame|신발,구두,운동화,슬리퍼,맨발
+tiger|권위와 힘|gain|animal|chase,meet|fear,joy|호랑이,백호,범,사자
+dog|믿음|tie|animal|meet,chase|joy,fear,sad|강아지,개,멍멍이,반려견,늑대,댕댕이
+cat|눈치와 독립|tie|animal|meet,watch|confuse,calm|고양이,길고양이,냥이
+cow|든든한 살림|gain|animal|gain,meet|calm,joy|소,황소,송아지,젖소,암소
+bird|소식|tie|animal|watch,meet|joy,calm|새,까치,까마귀,비둘기,독수리,학,참새,제비,닭
+rat|작은 근심|threat|animal|watch,chase|fear,confuse|쥐,생쥐,쥐떼,햄스터
+bug|거슬림|threat|animal|body,watch|fear,shame|벌레,바퀴벌레,구더기,개미,벌,나비,파리,모기,지네,곤충
+earthquake|흔들리는 바탕|threat|nature|watch,lose|fear|지진,땅이 갈라,건물이 무너,싱크홀
+rain|씻어 냄|feel|nature|watch,body|sad,calm|비,비를,소나기,폭우,우산,장마,천둥,번개
+snow|고요와 덮임|feel|nature|watch|calm,sad|눈,눈 내리,눈이 오,눈이 내,눈이 쌓,눈사람,함박눈,폭설,눈꿈
+sea|넓은 마음|feel|nature|watch,move|calm,fear|바다,파도,해일,쓰나미,해변,배를 타
+mountain|목표|path|nature|move|calm,joy|산,등산,산에,정상,산사태
+tree|뿌리와 자람|self|nature|watch|calm,sad|나무,숲,소나무,나뭇가지,고목
+naked|드러남|self|me|body|shame|벌거벗,알몸,발가벗,속옷,나체,옷을 벗
+surgery|몸 돌봄|self|me|body|fear,sad|수술,병원,아픈,암,입원,다치,주사,의사,질병
+kiss|가까워짐|tie|person|meet,body|joy,confuse,shame|키스,뽀뽀,스킨십,포옹,껴안,입맞춤,고백
+ancestor|그리움과 뿌리|tie|person|meet|sad,joy,calm|조상,할머니,할아버지,돌아가신,고인,제사,산소,무덤
+president|인정|gain|person|meet|joy|대통령,왕,임금,총리,높은 사람
+celebrity|동경|tie|person|meet|joy|연예인,아이돌,가수,배우,유명인
+parents|보호와 기대|tie|person|meet|sad,calm|엄마,아빠,어머니,아버지,부모
+cheating|믿음의 흔들림|tie|person|watch,lose|sad,fear,confuse|바람피,바람,외도,불륜,남편,아내,남자친구,여자친구
+gold|귀한 가치|gain|thing|gain,lose|joy|금,반지,금반지,목걸이,보석,다이아,팔찌,귀걸이
+fruit|결실|gain|nature|gain|joy|과일,사과,복숭아,감,수박,딸기,포도,밤,대추,귤,참외
+food|채움|gain|thing|gain,body|joy,calm|밥,음식,떡,고기,쌀,잔치,먹는,국수,김치,술
+lottery|바람과 기대|gain|thing|gain|joy|복권,로또,당첨,숫자,번호
+toilet|비워 냄|feel|thing|body,lose|shame,confuse|화장실,오줌,소변,변소
+army|벗어난 의무|path|person|test|fear,confuse|군대,재입대,입대,훈련소,제대,군인,전쟁
+late|놓칠까 하는 마음|path|me|test,lose|fear,confuse|지각,늦,놓치,기차,비행기,늦잠
+elevator|오르내림|path|thing|move|fear,confuse|엘리베이터,승강기,에스컬레이터,갇히
+stairs|한 걸음씩|path|thing|move|calm,confuse|계단,사다리
+phone|닿고 싶음|tie|thing|lose,meet|confuse,sad|전화,휴대폰,핸드폰,문자,카톡,연락
+reaper|끝에 대한 두려움|change|person|meet,chase|fear|저승사자,저승,지옥,염라대왕,검은 옷,천국
+murder|끊어 내고 싶음|change|person|watch|fear,shame|살인,죽이는,칼,범인,총,살해,죽였
+fight|눌러 둔 화|feel|person|meet|fear,shame|싸우,싸웠,다퉜,싸움,때리,맞는,말다툼,주먹,폭행
+thief|빼앗김|threat|person|lose,chase|fear|도둑,강도,소매치기,훔치,침입,도난

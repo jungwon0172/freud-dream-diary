@@ -1,0 +1,39 @@
+{
+ "name": "프로이트 꿈해몽",
+ "short_name": "꿈해몽",
+ "lang": "ko",
+ "start_url": "/index.html",
+ "scope": "/",
+ "display": "standalone",
+ "background_color": "#e4d9bd",
+ "theme_color": "#e4d9bd",
+ "description": "꿈해몽 사전과 꿈 일기",
+ "icons": [
+  {
+   "src": "/icons/192.png",
+   "sizes": "192x192",
+   "type": "image/png"
+  },
+  {
+   "src": "/icons/512.png",
+   "sizes": "512x512",
+   "type": "image/png"
+  },
+  {
+   "src": "/icons/maskable.png",
+   "sizes": "512x512",
+   "type": "image/png",
+   "purpose": "maskable"
+  }
+ ],
+ "shortcuts": [
+  {
+   "name": "한 줄 꿈 기록",
+   "url": "/diary.html"
+  },
+  {
+   "name": "30초 꿈 찾기",
+   "url": "/find.html"
+  }
+ ]
+}

@@ -5,7 +5,9 @@
     '그리움': '꿈에서 그리움을 느꼈다면 소재 자체보다 그것이 상징하는 시절, 사람, 감정을 그리워하는 것일 수 있습니다. 지금의 생활에서 채워지지 않은 것이 무엇인지 생각해 보세요.',
     '수치심': '꿈에서 수치심을 느꼈다면 타인의 평가나 체면에 대한 예민함이 높아진 상태일 수 있습니다. 최근 평가받거나 실수한 경험이 꿈으로 이어졌는지 살펴보세요.',
     '혼란': '꿈에서 혼란스러웠다면 선택이나 방향이 정해지지 않은 상태가 반영되었을 수 있습니다. 선택지를 종이에 적어 보면 혼란의 크기가 줄어드는 경우가 많습니다.',
-    '해방감': '꿈에서 해방감을 느꼈다면 지금 벗어나고 싶은 부담이 있거나, 이미 하나의 매듭이 풀리고 있다는 신호일 수 있습니다. 해방감이 어떤 상황과 닮았는지 떠올려 보세요.'
+    '해방감': '꿈에서 해방감을 느꼈다면 지금 벗어나고 싶은 부담이 있거나, 이미 하나의 매듭이 풀리고 있다는 신호일 수 있습니다. 해방감이 어떤 상황과 닮았는지 떠올려 보세요.',
+    '기쁨': '꿈에서 기뻤다면 무엇이 채워진 기쁨이었는지 살펴보세요. 얻어서 기뻤는지, 함께여서 기뻤는지에 따라 지금 바라는 것이 다르게 보입니다.',
+    '무서움': '꿈에서 무서웠다면 풀이보다 마음을 가라앉히는 일이 먼저입니다. 그다음 가장 무서웠던 순간의 바로 앞 장면을 떠올려 보세요. 두려움의 까닭은 절정보다 그 앞에 있는 경우가 많습니다.'
   };
   var LIFE = {
     work: '요즘 일이나 학업의 압박이 크다면 꿈은 낮 동안의 긴장을 정리하는 재료로 쓰였을 가능성이 큽니다. 프로이트가 말한 낮의 잔재처럼, 최근 업무와 평가의 장면이 꿈의 모양을 빌렸는지 확인해 보세요.',
@@ -34,13 +36,14 @@
       '<div class="entry"><h3 class="qa-q">③ 느낀 감정으로 보면 — '+esc(emo)+'</h3><p class="entry-text">'+esc(EMO[emo])+'</p></div>'+
       '<div class="entry"><h3 class="qa-q">④ 요즘의 상황과 연결하면</h3><p class="entry-text">'+esc(LIFE[life])+'</p></div>'+
       '<div class="entry"><h3 class="qa-q">⑤ 나에게 던져 볼 질문</h3><ul class="plain-list">'+q+'</ul><p class="entry-text">'+esc(d.action)+'</p></div>'+
-      '<p class="mt-16"><a class="btn small" href="dream/'+d.slug+'.html">'+esc(d.title)+' 전체 풀이 보기</a> <button class="btn small" id="i-save" type="button">일기에 저장</button> <span id="i-msg" class="small"></span></p>';
+      '<p class="mt-16"><a class="btn small" href="dream/'+d.slug+'.html">'+esc(d.title)+' 전체 풀이 보기</a> <button class="btn small ghost" id="i-save" type="button">일기에 저장</button> <button class="btn small ghost" id="i-card" type="button">카드 그림으로 받기</button> <span id="i-msg" class="small"></span></p>';
+    $('i-card').onclick = function(){ Site.card({top:'맞춤 해석', title:last.s[0], lines:[['장면의 의미', last.s[1]], ['느낀 감정: '+last.emo, EMO[last.emo].split('. ')[0]+'.'], ['나에게 던져 볼 질문', last.d.check[0]]]}); };
     var b = $('i-save');
     if (b) b.onclick = function(){
       try {
         var text = '[맞춤 해석] ' + last.d.title + ' / ' + last.s[0] + ' / 감정: ' + last.emo;
         if (window.DreamJournal && window.DreamJournal.add) {
-          window.DreamJournal.add({ date: new Date().toISOString().slice(0,10), text: text, tags: [last.d.title] });
+          window.DreamJournal.add({ date: Site.today(), text: text, tags: [last.d.title], emotion: last.emo });
           $('i-msg').textContent = '꿈 일기에 저장했습니다.';
         } else { $('i-msg').textContent = '일기 기능을 불러오지 못했습니다.'; }
       } catch(e){ $('i-msg').textContent = '저장하지 못했습니다.'; }

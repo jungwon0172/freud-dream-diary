@@ -1,0 +1,24 @@
+<div class="wrap hero"><h1>꿈 일기 쓰기<br>무의식의 흔적을 기록하는 서재</h1>
+<p class="lede">점괘를 주는 곳이 아니라, 내 꿈을 스스로 읽도록 돕는 기록장입니다. 한 줄만 적어도 충분하고, 내용은 이 브라우저에만 남습니다.</p>{WAVE}</div>
+<div class="wrap article-body">
+<div id="storage-notice" class="calm" hidden><strong>안내.</strong> 이 브라우저에서는 저장 공간을 쓸 수 없어, 지금 적는 기록은 이 화면을 벗어나면 사라집니다.</div>
+<section class="card" id="quick"><h2 class="mt-0">한 줄 빠른 기록</h2><p class="small">잠이 덜 깼다면 낱말만 적고 다시 주무세요.</p>
+<div class="search-row"><input type="text" id="qk-text" aria-label="한 줄 꿈 기록" placeholder="예: 계단, 외할머니, 초록색"><button class="btn ghost mic" type="button" id="qk-mic" hidden>말로 적기</button><button class="btn" type="button" id="qk-save">저장</button></div></section>
+<section id="write"><h2 id="w-title">자세히 적기</h2><div class="card">
+<div class="field"><label class="field-label" for="f-date">날짜</label><input type="date" id="f-date"></div>
+<div class="field"><label class="field-label" for="f-text">꿈의 내용 (기억나는 대로, 순서 상관없이)</label><textarea id="f-text" placeholder="예: 낯선 집 계단을 올라가는데 계단이 계속 늘어났다. 어릴 적 살던 동네 냄새가 났다..."></textarea><p><button class="btn small ghost mic" type="button" id="f-mic" hidden>말로 적기</button></p><p class="small" id="mic-note" hidden>브라우저에 따라 음성이 브라우저 회사의 서버로 전송되어 글자로 바뀝니다. <a href="privacy.html">자세히</a></p></div>
+<div class="field"><p class="field-label" id="tag-label">나온 것 (해당하는 것을 누르세요)</p><div class="chip-row" id="tag-row" role="group" aria-labelledby="tag-label"></div></div>
+<div class="field"><label class="field-label" for="f-emotion">깨어났을 때 느낀 감정</label><select id="f-emotion"><option value="">선택 안 함</option><option>불안</option><option>평온</option><option>그리움</option><option>수치심</option><option>혼란</option><option>해방감</option><option>기쁨</option><option>무서움</option></select></div>
+<p id="f-hint" class="small" aria-live="polite"></p>
+<p><button class="btn" id="btn-save" type="button">기록 저장하기</button> <button class="btn ghost" id="btn-cancel" type="button" hidden>고치기 취소</button></p></div></section>
+<section id="analyze"><h2>프로이트식 질문으로 들여다보기</h2><p class="small">정답은 없습니다. 답을 적은 뒤 위 기록에 이어 붙일 수 있습니다.</p>
+<div class="view v-theory"><label class="field-label" for="p-condensation"><b>압축</b> 여러 사람이나 장소가 하나로 섞인 장면이 있었나요? 무엇과 무엇이 겹쳐 보였나요?</label><textarea id="p-condensation" placeholder="예: 회사 상사의 얼굴인데 목소리는 아버지였다..."></textarea></div>
+<div class="view v-theory"><label class="field-label" for="p-displacement"><b>전치</b> 사소한데 이상하게 강한 감정이 실린 것이 있었나요? 그 감정은 원래 어디를 향한 것이었을까요?</label><textarea id="p-displacement" placeholder="예: 별거 아닌 물건 하나에 왜 그렇게 화가 났을까..."></textarea></div>
+<div class="view v-theory"><label class="field-label" for="p-residue"><b>낮의 잔재</b> 어제 겪은 일 가운데 이 꿈의 재료가 되었을 장면은 무엇인가요?</label><textarea id="p-residue" placeholder="예: 어제 낮에 옛 동료에게 연락이 왔었다..."></textarea></div>
+<p><button class="btn ghost" id="btn-append" type="button">위 답을 기록에 이어 붙이기</button> <a class="btn ghost" href="associate.html">자유연상으로 더 깊이</a></p></section>
+<section id="calendar"><h2>기록 달력과 월간 리포트</h2><div class="card"><div class="cal-head"><button class="btn small ghost" id="cal-prev" type="button">이전 달</button><b id="cal-label" aria-live="polite"></b><button class="btn small ghost" id="cal-next" type="button">다음 달</button></div><div class="cal-grid" id="cal-grid"></div><p class="small">점이 있는 날은 꿈을 적은 날입니다. 누르면 그날의 기록만 볼 수 있습니다.</p></div>
+<div class="card" id="report"></div></section>
+<section id="entries"><h2>지난 꿈들</h2><div class="search-row"><input type="text" id="e-q" aria-label="지난 기록에서 찾기" placeholder="지난 기록에서 찾기 (예: 계단)"><select id="e-emo" aria-label="감정으로 거르기"><option value="">모든 감정</option></select></div><p class="small" id="e-count" aria-live="polite"></p><div id="entries-list"></div></section>
+<section id="backup"><h2>기록 지키기</h2><p>브라우저 데이터를 지우면 기록도 사라집니다. 한 달에 한 번 파일로 보관해 두면 새 휴대전화로도 옮길 수 있습니다.</p>
+<p class="btn-row"><button class="btn" type="button" id="ex-json">파일로 내보내기</button> <button class="btn ghost" type="button" id="ex-txt">글로 내보내기</button> <button class="btn ghost" type="button" id="im-btn">파일 불러오기</button><input type="file" id="im-file" accept=".json,application/json" hidden aria-label="백업 파일 고르기"></p><p id="im-msg" class="small" aria-live="polite"></p>
+<p><a href="assets/dream-record-sheet.pdf" download>종이에 적는 꿈 해몽 기록지 PDF 내려받기</a></p></section></div>

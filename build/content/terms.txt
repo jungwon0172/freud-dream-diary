@@ -1,0 +1,17 @@
+압축|condensation|여러 사람이나 기억이 꿈에서 하나의 모습으로 겹쳐지는 것. 얼굴은 친구인데 목소리는 아버지인 경우입니다.|theory/condensation.html
+전치|displacement|중요한 감정이 엉뚱하고 사소한 대상으로 옮겨 가는 것. 상사에게 난 화가 책상 위 컵에 쏟아지는 식입니다.|theory/displacement.html
+소원성취|wish|꿈은 바라는 것이 이루어진 모습이라는 프로이트의 주장. 목마를 때 물 마시는 꿈이 쉬운 예입니다.|theory/wish-fulfillment.html
+낮의 잔재|residue|어제나 최근에 겪은 일이 꿈의 재료로 쓰인 것. 자기 전에 본 영상이 꿈에 나오는 경우입니다.|theory/day-residue.html
+현재몽|manifest|깨어나서 기억하는 꿈의 겉 이야기입니다.|theory/index.html
+잠재몽|latent|현재몽 뒤에 있다고 프로이트가 생각한 숨은 생각입니다.|theory/index.html
+렘수면|rem|눈이 빠르게 움직이고 생생한 꿈을 많이 꾸는 잠의 단계. 아침에 가까울수록 길어집니다.|read/when-we-dream.html
+위협 시뮬레이션|threat|꿈이 위험에 대처하는 연습장 노릇을 한다는 가설. 핀란드의 레본수오가 제안했습니다.|sources.html#revonsuo
+원형|archetype|어머니, 영웅, 그림자처럼 여러 문화의 이야기와 꿈에 되풀이해 나오는 이미지의 틀. 융의 용어입니다.|read/freud-and-jung.html
+그림자|shadow|내가 인정하고 싶지 않아 밀어 둔 나의 모습. 융의 용어입니다.|read/freud-and-jung.html
+페르소나|persona|사회에서 역할에 맞춰 쓰는 얼굴. 가면이라는 뜻의 융의 용어입니다.|read/freud-and-jung.html
+보상|compensation|의식이 한쪽으로 치우쳤을 때 꿈이 반대쪽을 보여 주어 균형을 맞춘다는 융의 생각입니다.|read/freud-and-jung.html
+자각몽|lucid|꿈을 꾸면서 '이것은 꿈이다'라고 아는 꿈입니다.|read/lucid-dream.html
+가위눌림|paralysis|정신은 깼지만 몸은 아직 풀려 있어 잠깐 움직이지 못하는 현상. 수면마비라고도 합니다.|read/sleep-paralysis.html
+태몽|taemong|아이를 가질 조짐이라고 믿어 온 꿈입니다.|taemong.html
+연속성 가설|continuity|꿈이 깨어 있을 때의 생활, 관심, 걱정과 이어진다는 생각입니다.|read/dream-memory.html
+투사|projection|내 안에 있는 마음을 다른 사람의 것으로 느끼는 일입니다.|read/freud-and-jung.html
