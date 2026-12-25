@@ -324,6 +324,7 @@ for n, s in enumerate(SLUGS):
     kindof = {'trad': 'trad', 'why': 'trad', 'freud': 'theory', 'jung': 'jung', 'res': 'res'}
     for k in order:
         t = HEAD[k][(lay + n // 3) % 4]
+        if k == 'jung' and '융' not in d['J']: t = '다른 관점으로 보기'
         tl.append((k, t))
         kd = kindof.get(k)
         badge = f'<span class="badge">{KIND[kd]}</span>' if kd else ''
